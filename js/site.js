@@ -50,33 +50,45 @@ window.addEventListener('pageshow', () => {
   document.querySelectorAll('.expander, .viewer').forEach(n => n.remove());
 });
 
-// Slideshow: fades between photos every 5 s; arrows step manually; hover pauses.
+// Slideshow: photos show for 5 s; videos play through once, then it moves on.
+// Arrows step manually; hovering pauses photos.
 document.querySelectorAll('.slides').forEach(show => {
-  const imgs = [...show.querySelectorAll('img')];
-  if (imgs.length === 0) return;
-  let i = 0;
-  imgs[0].classList.add('on');
-  if (imgs.length < 2) return;
+  const items = [...show.querySelectorAll('img, video')];
+  if (items.length === 0) return;
+  let i = 0, timer = null, paused = false;
 
   const ui = document.createElement('div');
   ui.className = 'slide-ui';
   ui.innerHTML = '<button aria-label="Previous">‹</button><span class="count"></span><button aria-label="Next">›</button>';
-  show.appendChild(ui);
+  if (items.length > 1) show.appendChild(ui);
   const count = ui.querySelector('.count');
 
-  const go = n => {
-    imgs[i].classList.remove('on');
-    i = (n + imgs.length) % imgs.length;
-    imgs[i].classList.add('on');
-    count.textContent = (i + 1) + ' / ' + imgs.length;
-  };
-  go(0);
+  items.forEach(el => {
+    if (el.tagName === 'VIDEO') {
+      el.muted = true; el.playsInline = true; el.preload = 'metadata';
+      el.addEventListener('ended', () => go(i + 1));
+    }
+  });
+
+  function go(n) {
+    clearTimeout(timer);
+    const old = items[i];
+    old.classList.remove('on');
+    if (old.tagName === 'VIDEO') old.pause();
+    i = (n + items.length) % items.length;
+    const el = items[i];
+    el.classList.add('on');
+    count.textContent = (i + 1) + ' / ' + items.length;
+    if (items.length < 2) { if (el.tagName === 'VIDEO') { el.loop = true; el.play(); } return; }
+    if (el.tagName === 'VIDEO') { el.currentTime = 0; el.play(); }
+    else if (!paused) timer = setTimeout(() => go(i + 1), 5000);
+  }
 
   const [prev, next] = ui.querySelectorAll('button');
   prev.addEventListener('click', () => go(i - 1));
   next.addEventListener('click', () => go(i + 1));
+  show.addEventListener('mouseenter', () => { paused = true; if (items[i].tagName !== 'VIDEO') clearTimeout(timer); });
+  show.addEventListener('mouseleave', () => { paused = false; if (items[i].tagName !== 'VIDEO') timer = setTimeout(() => go(i + 1), 5000); });
 
-  let timer = setInterval(() => go(i + 1), 5000);
-  show.addEventListener('mouseenter', () => clearInterval(timer));
-  show.addEventListener('mouseleave', () => { timer = setInterval(() => go(i + 1), 5000); });
+  go(0);
 });
