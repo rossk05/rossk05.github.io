@@ -26,22 +26,22 @@ document.querySelectorAll('a.card').forEach(card => {
   });
 });
 
-// Gallery boxes (only ones that contain a real photo)
-document.querySelectorAll('.photo').forEach(box => {
-  box.addEventListener('click', () => {
-    const img = box.querySelector('img');
-    if (!img) return;
-    grow(box, paper, x => {
-      const v = document.createElement('div');
-      v.className = 'viewer';
-      v.innerHTML = `<img src="${img.src}" alt="${img.alt}">`;
-      document.body.appendChild(v);
-      requestAnimationFrame(() => v.classList.add('open'));
-      const close = () => { v.remove(); x.remove(); document.removeEventListener('keydown', esc); };
-      const esc = e => { if (e.key === 'Escape') close(); };
-      v.addEventListener('click', close);
-      document.addEventListener('keydown', esc);
-    });
+// Gallery: click a photo to view it full size; click again or press Esc to close
+document.querySelectorAll('.photo img').forEach(img => {
+  img.closest('.photo').addEventListener('click', () => {
+    const v = document.createElement('div');
+    v.className = 'viewer';
+    v.innerHTML = `<img src="${img.src}" alt="${img.alt}">`;
+    document.body.appendChild(v);
+    requestAnimationFrame(() => v.classList.add('open'));
+    const close = () => {
+      v.classList.remove('open');
+      setTimeout(() => v.remove(), 250);
+      document.removeEventListener('keydown', esc);
+    };
+    const esc = e => { if (e.key === 'Escape') close(); };
+    v.addEventListener('click', close);
+    document.addEventListener('keydown', esc);
   });
 });
 
