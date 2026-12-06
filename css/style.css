@@ -113,3 +113,5 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
 /* ---------- VIDEOS IN THE GALLERY ---------- */
 .photo video { display: block; width: 100%; height: auto; }
 .photo:has(video) { cursor: default; }
+
+.box p a { text-decoration: underline; }
