@@ -55,9 +55,18 @@
       </div>
       <div class="box wide">
         <h2>Technical Details</h2>
-        <p>To hit a target apogee rather than simply fly as high as possible, the rocket deploys airbrakes during coast to add drag. Drag grows with the square of velocity, so the brakes are most effective early in coast.</p>
-        <p class="eq">D = ½ ρ v² C<sub>D</sub> A</p>
-        <p>[EDIT: Stability margin, recovery, key numbers.]</p>
+        <p>KRONOS was designed first and foremost to meet the requirements of AURC. In brief, the vehicle must not be a guided missile. This requires the use of passive flight control techniques (fins, stability margin, overall aerodynamic shape) which allow us to achieve a relatively optimal trajectory to 10,000ft. As is common in airborne vehicle design, it is highly desirable for the vehicle to be passively stable, which means, in general, having the centre of pressure further aft than the centre of gravity. The addition of tail fins moves the CP further aft at a rate faster than the also aft-moving CG, producing a 'positive' static margin.  
+          However, for KRONOS, passive stability was only the bare minimum, considering the main 'philosophy' of the project was to incorporate new-and-improved subsystem designs. An important addition was the aibrake system, developed by the flight systems team, which is used to control the apogee of the vehicle. As an entry in the 10,000ft category, in an ideal world KRONOS should reach exactly 10,000ft and recover perfectly. Apogee 'closeness' accounts for around 30% of a team's overall score, so naturally it was a flight element to which we gave a lot of attention. Our airbrakes were, in my opinion, the most complex subsystem both mechanically and from a software perspective.
+          Here I would like to provide a very simple overview of the airbrake design and function. PLEASE NOTE: I was not on the flight systems team and do not intend to take credit for any of this work. 
+        </p>
+        <p>Firstly, airbrakes were sized. Size is ultimately limited by the internal diameter of the airframe.</p>
+        <p>The deployment mechanism (high-torque servo and rail geometery) was developed and manufactured.</p>
+        <p>Simulations began. Since we lacked validation from test data, a simulation-based approach was the only option. </p>
+        <p>Using ANSYS Fluent CFD, deployment magnitudes were mapped to drag coefficients. A look-up table was produced from this data modelling the relationship between the simulated drag
+          force, velocity, and deployment.</p>
+        <p>The team was shortlisted for the LEAP / PDS VISION Computational modelling and simulation award. For those interested, you may read their report here. </p>
+        
+        <p>KRONOS' AURC flight marked ARD's first successful deployment of airbrakes. </p>
       </div>
       <div class="box">
         <h2>Lessons learnt</h2>
