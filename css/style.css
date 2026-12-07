@@ -115,3 +115,14 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .photo:has(video) { cursor: default; }
 
 .box p a { text-decoration: underline; }
+
+/* ---------- SUBSYSTEM DROPDOWNS ---------- */
+.subsys { border-top: 1px solid #cfcfcf; }
+.subsys:last-of-type { border-bottom: 1px solid #cfcfcf; margin-bottom: 1rem; }
+.subsys summary { list-style: none; cursor: pointer; display: flex; justify-content: space-between; padding: 0.9rem 0; font-weight: 700; }
+.subsys summary::-webkit-details-marker { display: none; }
+.subsys summary::after { content: "+"; font-weight: 400; }
+.subsys[open] summary::after { content: "−"; }
+.subsys .body { padding-bottom: 1.2rem; }
+.box .body p + p { margin-top: 0.8rem; }
+.box p a { text-decoration: underline; }
