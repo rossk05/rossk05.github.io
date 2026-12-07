@@ -56,19 +56,48 @@
       </div>
       <div class="box wide">
         <h2>Technical Details</h2>
-        <p>KRONOS was designed first and foremost to meet the requirements of AURC. In brief, the vehicle must not be a guided missile. This requires the use of passive flight control techniques (fins, stability margin, overall aerodynamic shape) which allow us to achieve a relatively optimal trajectory to 10,000ft. As is common in airborne vehicle design, it is highly desirable for the vehicle to be passively stable, which means, in general, having the centre of pressure further aft than the centre of gravity. The addition of tail fins moves the CP further aft at a rate faster than the also aft-moving CG, producing a 'positive' static margin.  
-          However, for KRONOS, passive stability was only the bare minimum, considering the main 'philosophy' of the project was to incorporate new-and-improved subsystem designs. An important addition was the aibrake system, developed by the flight systems team, which is used to control the apogee of the vehicle. As an entry in the 10,000ft category, in an ideal world KRONOS should reach exactly 10,000ft and recover perfectly. Apogee 'closeness' accounts for around 30% of a team's overall score, so naturally it was a flight element to which we gave a lot of attention. Our airbrakes were, in my opinion, the most complex subsystem both mechanically and from a software perspective.
-          Here I would like to provide a very simple overview of the airbrake design and function. PLEASE NOTE: I was not on the flight systems team and do not intend to take credit for any of this work. 
-        </p>
-        <p>Firstly, airbrakes were sized. Size is ultimately limited by the internal diameter of the airframe.</p>
-        <p>The deployment mechanism (high-torque servo and rail geometery) was developed and manufactured.</p>
-        <p>Simulations began. Since we lacked validation from test data, a simulation-based approach was the only option. </p>
-        <p>Using ANSYS Fluent CFD, deployment magnitudes were mapped to drag coefficients. A look-up table was produced from this data modelling the relationship between the simulated drag
-          force, velocity, and deployment.</p>
-          <p>The flight systems team was shortlisted for the LEAP / PDS VISION Computational Modelling and Simulation Award. You can read their report <a href="../files/report aibrakes.pdf" target="_blank">here</a>.</p>
-          <p>Effectively, the architecture works by first using fused barometer and accelerometer data to make an apogee prediction. Based on this prediction the airbrakes are deployed in accordance with lookup table data. 
+        <p>KRONOS was designed first and foremost to meet the requirements of AURC. In brief, the vehicle must not be a guided missile. This requires the use of passive flight control techniques (fins, stability margin, overall aerodynamic shape), which allow us to achieve a relatively optimal trajectory to 10,000 ft. As is common in airborne vehicle design, it is highly desirable for the vehicle to be passively stable, which means, in general, having the centre of pressure further aft than the centre of gravity. The addition of tail fins moves the CP further aft at a rate faster than the also aft-moving CG, producing a 'positive' static margin.</p>
+        <p>However, for KRONOS, passive stability was only the bare minimum, considering the main 'philosophy' of the project was to incorporate new-and-improved subsystem designs.</p>
 
-          <p>KRONOS's flight at AURC 2026 marked ARD's first successful airbrake deployment.</p>
+        <details class="subsys">
+          <summary>Flight systems: airbrakes</summary>
+          <div class="body">
+            <p>An important addition was the airbrake system, developed by the flight systems team, which is used to control the apogee of the vehicle. As an entry in the 10,000 ft category, in an ideal world, KRONOS should reach exactly 10,000 ft and recover perfectly. Apogee 'closeness' accounts for around 30% of a team's overall score, so naturally it was a flight element to which we gave a lot of attention. Our airbrakes were, in my opinion, the most complex subsystem, both mechanically and from a software perspective.</p>
+            <p>Here I would like to provide a very simple overview of the airbrake design and function. PLEASE NOTE: I was not on the flight systems team and do not intend to take credit for any of this work.</p>
+            <p>Firstly, the airbrakes were sized. Size is ultimately limited by the internal diameter of the airframe.</p>
+            <p>The deployment mechanism (high-torque servo and rail geometry) was developed and manufactured.</p>
+            <p>Simulations began. Since we lacked validation from test data, a simulation-based approach was the only option.</p>
+            <p>Using ANSYS Fluent CFD, deployment magnitudes were mapped to drag coefficients. A look-up table was produced from this data, modelling the relationship between the simulated drag force, velocity, and deployment.</p>
+            <p>The flight systems team was shortlisted for the LEAP / PDS VISION Computational Modelling and Simulation Award. You can read their report <a href="../files/airbrake-report.pdf" target="_blank">here</a>.</p>
+            <p>Effectively, the architecture works by first using fused barometer and accelerometer data to make an apogee prediction. Based on this prediction, the airbrakes are deployed in accordance with look-up table data.</p>
+            <p>KRONOS's flight at AURC 2026 marked ARD's first successful airbrake deployment.</p>
+          </div>
+        </details>
+
+        <details class="subsys">
+          <summary>Flight systems: recovery</summary>
+          <div class="body"><p>[EDIT]</p></div>
+        </details>
+
+        <details class="subsys">
+          <summary>Aerostructures</summary>
+          <div class="body"><p>[EDIT]</p></div>
+        </details>
+
+        <details class="subsys">
+          <summary>Avionics</summary>
+          <div class="body"><p>[EDIT]</p></div>
+        </details>
+
+        <details class="subsys">
+          <summary>Payload</summary>
+          <div class="body"><p>[EDIT]</p></div>
+        </details>
+
+        <details class="subsys">
+          <summary>Ground station</summary>
+          <div class="body"><p>[EDIT]</p></div>
+        </details>
       </div>
       <div class="box">
         <h2>Lessons learnt</h2>
@@ -80,8 +109,6 @@
           <li>Implement some more stringent project managment techniques.</li>
           <li></li>
         </ul>
-        <h2 style="margin-top:2rem">Reflection</h2>
-        <p>[EDIT: What you'd do differently, how you grew, what you're proud of.]</p>
       </div>
     </section>
 
