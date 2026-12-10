@@ -66,10 +66,9 @@
               <p>As a payload team member, I was partly responsible for the design, function and justification of our 2025 LIGHTNING payload. The initial idea was to create a hyperspectral imaging system which was capable of detecting wildfires on the ground. This rocket-mounted system provided an alternative to current means of wildfire detection which use satellites or drones. As it was a relatively unexplored concept, we ran with the idea.</p>
               <p>The preliminary design was to follow the below diagram. A FLIR Lepton 3.5 (longwave infrared) camera was used due to its relatively low cost and high accessibility. This would be connected to a Raspberry Pi, acting as the system's onboard computer and data logger. Initially, we wanted to incorporate a live stream of the IR image to a ground station, which necessitated communication with the avionics board via a CAN transceiver. However, as the project became more and more time-constrained, we realised the ground station would unfortunately never eventuate. This removed a lot of complexity associated with live telemetry from our design.</p>
               <div class="pics">
-                <figure><img src="../images/lightning/block.diagram.png" alt=""><figcaption>Preliminary system block diagram</figcaption></figure>
+                <figure style="grid-column:1/-1"><img src="../images/lightning/block.diagram.png" alt=""><figcaption>Preliminary system block diagram</figcaption></figure>
                 <figure><img src="../images/lightning/flir.png" alt=""><figcaption>FLIR Lepton 3.5 drawing</figcaption></figure>
                 <figure><img src="../images/lightning/breakout.png" alt=""><figcaption>PureThermal breakout board</figcaption></figure>
-                
               </div>
               <p>The final system was quite rudimentary. After AURC in August 2025, I was the last remaining active member of the payload team, and had to finalise the system before the September Bendigo/Serpentine launch. I naturally chose to do things simply, given that the project had been affected by the unnecessary addition of complexity. It worked as follows:</p>
               <ul>
