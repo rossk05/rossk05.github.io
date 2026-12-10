@@ -65,7 +65,7 @@
             <div class="body">
               <p>As a payload team member, I was partly responsible for the design, function and justification of our 2025 LIGHTNING payload. The initial idea was to create a hyperspectral imaging system which was capable of detecting wildfires on the ground. This rocket-mounted system provided an alternative to current means of wildfire detection which use satellites or drones. As it was a relatively unexplored concept, we ran with the idea.</p>
               <p>The preliminary design was to follow the below diagram. A FLIR Lepton 3.5 (longwave infrared) camera was used due to its relatively low cost and high accessibility. This would be connected to a Raspberry Pi, acting as the system's onboard computer and data logger. Initially, we wanted to incorporate a live stream of the IR image to a ground station, which necessitated communication with the avionics board via a CAN transceiver. However, as the project became more and more time-constrained, we realised the ground station would unfortunately never eventuate. This removed a lot of complexity associated with live telemetry from our design.</p>
-              <div class="pics">
+              <div class="pics two">
                 <figure style="grid-column:1/-1"><img src="../images/lightning/block.diagram.png" alt=""><figcaption>Preliminary system block diagram</figcaption></figure>
                 <figure><img src="../images/lightning/flir.png" alt=""><figcaption>FLIR Lepton 3.5 drawing</figcaption></figure>
                 <figure><img src="../images/lightning/breakout.png" alt=""><figcaption>PureThermal breakout board</figcaption></figure>
@@ -79,7 +79,7 @@
                 <li>To save space, I wanted to minimise the number of frames that were captured, and therefore had to estimate the time between battery 'plug-in' and launch, and delay frame capture by this amount. Of course, there was plenty of margin.</li>
               </ul>
               <p>As stated, I am sure there was a more elegant solution to this problem (trigger via accelerometer, pull-pin arming, AI filtering), but I just lacked the time. Unfortunately, despite many successful bench tests and integration/timing runs, upon recovery of the payload after the Bendigo launch and plugging the system into the monitor, I found that the Raspberry Pi had only logged around 1000 frames, all of which were taken prior to the launch. Thus, we didn't get any meaningful data from a raised altitude, as desired. Since the issue was not with my timing script, I suspect the camera itself had been affected after it was integrated, either due to rough handling during the rush of integrating the rest of the rocket, a wiring disconnect, or some damage during ignition of the black powder charges. Whatever it was, I was of course disappointed to not see my work eventuate into a successful product, but if I were to do this again (and I likely will), it would be considerably improved.</p>
-              <div class="pics">
+              <div class="pics two">
                 <figure><img src="../images/lightning/IMG_9093.JPG" alt=""><figcaption>Payload stack and mounting block</figcaption></figure>
                 <figure><img src="../images/lightning/IMG_5993.jpeg" alt=""><figcaption>Me working on the payload</figcaption></figure>
               </div>
