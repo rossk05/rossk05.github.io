@@ -57,8 +57,11 @@
       <div class="box wide">
         <h2>Technical Details</h2>
         <p>KRONOS was designed first and foremost to meet the requirements of AURC. In brief, the vehicle must not be a guided missile. This requires the use of passive flight control techniques (fins, stability margin, overall aerodynamic shape), which allow us to achieve a relatively optimal trajectory to 10,000 ft. As is common in airborne vehicle design, it is highly desirable for the vehicle to be passively stable, which means, in general, having the centre of pressure further aft than the centre of gravity. The addition of tail fins moves the CP further aft at a rate faster than the also aft-moving CG, producing a 'positive' static margin. However, for KRONOS, passive stability was only the bare minimum, considering the main philosophy of the project was to incorporate new-and-improved subsystem designs.</p>
-        <p>KRONOS used a M-class COTS motor (Aerotech M-1845 NT) providing a total impulse of 8308Ns and avergae thrust of 1875N. The whole vehicle was designed to overshoot its 10,000ft target by 1,000ft, to accomodate for drag devices which can adjust a vehicle's apogee on the fly. 
-        <p></p>
+        <p>KRONOS used an M-class COTS motor (Aerotech M-1845 NT) providing a total impulse of 8308 N·s and average thrust of 1875 N. The whole vehicle was designed to overshoot its 10,000 ft target by 1,000 ft, to accommodate drag devices which can adjust a vehicle's apogee on the fly.</p>
+        <div class="pics two">
+          <figure style="grid-column:1/-1"><img src="../images/kronos/internals.png" alt=""><figcaption>Internal subsystem layout of KRONOS</figcaption></figure>
+        </div>
+
         <details class="subsys">
           <summary>Airbrakes</summary>
           <div class="body">
@@ -68,32 +71,50 @@
             <p>The deployment mechanism (high-torque servo and rail geometry) was developed and manufactured.</p>
             <p>Simulations began. Since we lacked validation from flight test data, a simulation-based approach was the only option.</p>
             <p>Using ANSYS Fluent CFD, deployment magnitudes were mapped to drag coefficients. A look-up table was produced from this data, modelling the relationship between the simulated drag force, velocity, and deployment.</p>
-            <p>The flight systems team was shortlisted for the LEAP / PDS VISION Computational Modelling and Simulation Award. You can read their report <a href="../files/report airbrakes.pdf" target="_blank">here</a>.</p>
+            <p>The flight systems team was shortlisted for the LEAP / PDS VISION Computational Modelling and Simulation Award. You can read their report <a href="../files/report%20airbrakes.pdf" target="_blank">here</a>.</p>
             <p>Effectively, the architecture works by first using fused barometer and accelerometer data to make an apogee prediction. Based on this prediction, the airbrakes are deployed in accordance with look-up table data such that the apogee prediction converges to 10,000 ft.</p>
             <p>KRONOS's flight at AURC 2026 marked ARD's first successful airbrake deployment.</p>
+            <div class="pics two">
+              <figure><img src="../images/kronos/aibrake%20geo.png" alt=""><figcaption>Airbrake geometry</figcaption></figure>
+            </div>
           </div>
         </details>
 
         <details class="subsys">
           <summary>Recovery</summary>
           <div class="body">
-            <p>KRONOS marked ARD's first use of a pneumatic deployment. By deployment, I am referring to the seperation of body tubes for parachute deployment. The rapid release of gas from a pneumatic capsule allows this seperation to occur, and is effectively a controlled explosion popping the nosecone off the vehicle. The parachutes are connected to shock chords, and the shock chords are connected to the nose and body sections, and so as the nosecone drops away and the shock chords extend, the chutes are allowed to inflate.</p></div>
-            <p>Another first for ARD was the use of single-separation deployment, where both the main and drogue chutes are released from a single deployment event. Please note this does not imply simultaneity in drogue and main inflation, but simply rather the vehicle does not need to separate at two locations for the two parachutes to deploy. </p>
-          </details>
+            <p>KRONOS marked ARD's first use of a pneumatic deployment. By deployment, I am referring to the separation of body tubes for parachute deployment. The rapid release of gas from a pneumatic capsule allows this separation to occur, and is effectively a controlled explosion popping the nosecone off the vehicle. The parachutes are connected to shock cords, and the shock cords are connected to the nose and body sections, and so as the nosecone drops away and the shock cords extend, the chutes are allowed to inflate.</p>
+            <p>Another first for ARD was the use of single-separation deployment, where both the main and drogue chutes are released from a single deployment event. Please note this does not imply simultaneity in drogue and main inflation, but rather simply that the vehicle does not need to separate at two locations for the two parachutes to deploy.</p>
+            <div class="pics two">
+              <figure style="grid-column:1/-1"><img src="../images/kronos/pnuematic.png" alt=""><figcaption>Pneumatic deployment system</figcaption></figure>
+            </div>
+          </div>
+        </details>
 
         <details class="subsys">
           <summary>Aerostructures</summary>
           <div class="body">
-            <p>The fabrication of the KRONOS airframe was a relatively trivial task, considering there is little variation in composite body tube manufacturing between years. However, in the spirit of KRONOS, improvements were of course implemented. The fin geometry (swept trapezoid) used on KRONOS was the most complex ARD has manufactured, and was intended to reduce fin flutter. </p>
-            <p>The further addition of a boat-tail aimed to decrease the pressure drag generated by KRONOS by delaying flow separation and decreasing the size of the wake produced at the aft end. This made it particularly difficult to undertake the carbon fibre tip-to-tip wet layup on the fin and boat-tail sections, and so we took extre precaution in ensuring the position and weave angle of the carbon fibre layers provided adequate structural reinforcement. The fin layup on KRONOS ended up being so excessive that, despite a larger-than-expected indicated landing load of 24 g, all concentrated on a single fin, there was no damage whatsoever.</p>        </details>
+            <p>The fabrication of the KRONOS airframe was a relatively trivial task, considering there is little variation in composite body tube manufacturing between years. However, in the spirit of KRONOS, improvements were of course implemented. The fin geometry (swept trapezoid) used on KRONOS was the most complex ARD has manufactured, and was intended to reduce fin flutter.</p>
+            <p>The further addition of a boat-tail aimed to decrease the pressure drag generated by KRONOS by delaying flow separation and decreasing the size of the wake produced at the aft end. This made it particularly difficult to undertake the carbon fibre tip-to-tip wet layup on the fin and boat-tail sections, and so we took extra precaution in ensuring the position and weave angle of the carbon fibre layers provided adequate structural reinforcement. The fin layup on KRONOS ended up being so excessive that, despite a larger-than-expected indicated landing load of 24 g, all concentrated on a single fin, there was no damage whatsoever.</p>
+            <div class="pics two">
+              <figure><img src="../images/kronos/IMG_1442.jpeg" alt=""><figcaption>Almost finished empennage</figcaption></figure>
+              <figure><img src="../images/kronos/ALX01124.JPG" alt=""><figcaption>Recovered empennage</figcaption></figure>
+            </div>
+          </div>
+        </details>
 
         <details class="subsys">
           <summary>Payload</summary>
           <div class="body">
-            <p>At the beginning of the KRONOS design cycle, I acted as a payload advisor to the payload subteam, and helped them to refine an initial idea that they had been presented through an industry partnership. This idea involved space agriculture, and was eventually refined to investigate water retention in soil under varying acceleration profiles, with particular focus on microgravity. Preliminary simulations in OpenRocket indicated that KRONOS would experience around 1–2 seconds of microgravity immediately after apogee, and would experience up to 9 g during the boost phase. Thus, we figured that the acceleration profile was broad enough for the collection of meaningful data under this initial payload idea.</p></div>
+            <p>At the beginning of the KRONOS design cycle, I acted as a payload advisor to the payload subteam, and helped them to refine an initial idea that they had been presented through an industry partnership. This idea involved space agriculture, and was eventually refined to investigate water retention in soil under varying acceleration profiles, with particular focus on microgravity. Preliminary simulations in OpenRocket indicated that KRONOS would experience around 1–2 seconds of microgravity immediately after apogee, and would experience up to 9 g during the boost phase. Thus, we figured that the acceleration profile was broad enough for the collection of meaningful data under this initial payload idea.</p>
             <p>Running with this conceptual design, I produced a simple preliminary 2U CubeSat design of a system that could measure the changes in water distribution within soils. This would provide us with an idea of the retentiveness of the soil, a property which is important when growing plants in space, as we want as little water movement within the soil as possible.</p>
-            <p>The team ended up manufacturing a heavily-iterated design, which was extremely robust and worked very well. Please see the attached image in the gallery.</p>
-          </details>
+            <p>The team ended up manufacturing a heavily iterated design, which was extremely robust and worked very well. Please see the image below.</p>
+            <div class="pics two">
+              <figure><img src="../images/kronos/IMG_1422.jpeg" alt=""><figcaption>Complete assembly of the payload</figcaption></figure>
+            </div>
+          </div>
+        </details>
+      </div>
 
       </div>
       <div class="box">
