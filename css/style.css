@@ -138,3 +138,43 @@ img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .specs th{text-align:left;font-weight:700;padding:1.2rem 0 .4rem;border-bottom:1px solid #cfcfcf;}
 .specs td{padding:.45rem 0;border-bottom:1px solid #dcdcdc;vertical-align:top;}
 .specs td:first-child{color:var(--muted);width:45%;padding-right:1rem;}
+
+/* ---------- PROFILE ---------- */
+
+.profile {
+  width: 115px;
+  height: 115px;
+  margin: 0 auto 2rem;
+  border-radius: 50%;
+  overflow: hidden;
+}
+
+.profile img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center 40%;
+}
+
+/* ---------- LANDING ADJUSTMENTS ---------- */
+
+.id {
+  text-align: center;
+  font-size: 1.05rem;
+  line-height: 1.6;
+  padding: 2rem;
+}
+
+.id .name {
+  font-size: 2rem;
+  margin-bottom: 0.4rem;
+}
+
+.id .role {
+  font-size: 0.95rem;
+  color: var(--muted);
+}
+
+.id .links {
+  margin-top: 1.3rem;
+}
