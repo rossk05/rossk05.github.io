@@ -49,14 +49,16 @@
         <h2>Technical Details</h2>
             <p>MBE is, in essence, little more than ultra-high vacuum (UHV) based evaporation. Three main elements are involved in MBE: molecular beam physics, UHV physics, and evaporation sources (effusion cells). However, actually implementing the concept of UHV deposition in the real world is incredibly complex. I would therefore like to keep my overview simple but broad enough so the reader has an understanding of the entire system.</p>
             <div class="pics two">
-              <figure style="grid-column:1/-1"><img src="../images/mbe/mbe%20process.jpg" alt="Block diagram of the MBE process"><figcaption>Block diagram of the MBE process</figcaption></figure>
-              <figure style="grid-column:1/-1"><img src="../images/mbe/MBeschematic.webp" alt="Schematic of an MBE growth chamber"><figcaption>MBE growth chamber, with the effusion cells on the left</figcaption></figure>
+              <div class="pics two">
+                <figure><img src="../images/mbe/mbe%20process.png" alt="Block diagram of the MBE process"><figcaption>Block diagram of the MBE process</figcaption></figure>
+                <figure><img src="../images/mbe/MBeschematic.webp" alt="Schematic of an MBE growth chamber"><figcaption>MBE growth chamber, with the effusion cells on the left</figcaption></figure>
+              </div>
             </div>
 
             <h3>Necessity of a vacuum environment</h3>
             <p>UHV is critical in the formation of molecular beams for a few reasons. Firstly, having less 'stuff' within the growth chamber lowers the chance that the molecular beam will collide with or 'recruit' anything on its way to the substrate. In gas kinetics, this is described by a particle's 'mean free path', which is very important in MBE. Mean free path refers to the average distance a gas particle will travel (in a certain environment) before colliding with another. In MBE, it is highly desired that the mean free path of the molecular beam is larger than the internal diameter of the vacuum chamber. This only requires a pressure of around 10<sup>-5</sup> torr, but far lower pressures are needed to stop residual gas from contaminating the crystal as it grows. The systems that I worked on operated between 10<sup>-9</sup> and 10<sup>-12</sup> torr. In order to achieve pressures of such a small magnitude, various pumping regimes must be used.</p>
             <div class="pics two">
-              <figure><img src="../images/mbe/epitaxy_schematic_jpg_andsubline_hr_1over4.jpg" alt="Atoms landing on a substrate to form an epitaxial layer"><figcaption>Epitaxial growth</figcaption></figure>
+              <figure class="mid"><img src="../images/mbe/epitaxy_schematic_jpg_andsubline_hr_1over4.jpg" alt="Atoms landing on a substrate to form an epitaxial layer"><figcaption>Epitaxial growth</figcaption></figure>
             </div>
 
             <h3>Pumping and bakeout</h3>
